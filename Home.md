@@ -1,4 +1,4 @@
-How to make a graph come alive?
+## How to make a graph come alive?
 
 This project aims to create an interactive graph to show relationships between sociodemographics and health metrics. The graph was generated based on the 2014 American Community Survey (ACS) 1-year estimates.
 
@@ -14,3 +14,12 @@ This repository contains the following files:
 |Resources/[app.js](https://github.com/rochiecuevas/Data_Journalism/blob/master/Resources/app.js)|contains code that runs the static graph (poverty vs obesity)|
 |Resources/[app2.js](https://github.com/rochiecuevas/Data_Journalism/blob/master/Resources/app2.js)|contains code that runs the interactive graph (three variables assigned to the x- and the y-axis each)|
 
+## Previewing results
+To see the interactive graph:
+
+|Step No.|Description|Code (if applicable)|
+|---|---|---|
+|1|Open index.html in Terminal|`Data_Journalism rochiecuevas$`|
+|2|Activate the Python virtual environment|`Data_Journalism rochiecuevas$ source activate PythonData`|
+|3|Activate the Python server|`(PythonData):Data_Journalism rochiecuevas$ python -m http:server`|
+|4|Copy the http port provided to the address bar of the Firefox browser| ![graph](https://github.com/rochiecuevas/Data_Journalism/blob/master/Screenshots/interactive_chart.png)|
