@@ -22,4 +22,4 @@ To see the interactive graph:
 |1|Open index.html in Terminal|`Data_Journalism rochiecuevas$`|
 |2|Activate the Python virtual environment|`Data_Journalism rochiecuevas$ source activate PythonData`|
 |3|Activate the Python server|`(PythonData):Data_Journalism rochiecuevas$ python -m http:server`|
-|4|Copy the http port provided in Terminal to the address bar of the Firefox browser| ![graph](https://github.com/rochiecuevas/Data_Journalism/blob/master/Screenshots/interactive_chart.png)|
+|4|Copy the http port provided in Terminal (http://0.0.0.0:8000/) to the address bar of the Firefox browser| ![graph](https://github.com/rochiecuevas/Data_Journalism/blob/master/Screenshots/interactive_chart.png)|
